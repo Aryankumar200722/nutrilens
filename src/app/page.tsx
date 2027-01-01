@@ -1,6 +1,6 @@
 "use client";
 
-import { FormEvent, useState } from "react";
+import { useState, type FormEvent } from "react";
 
 const Arrow = ({ diagonal = false }: { diagonal?: boolean }) => (
   <svg viewBox="0 0 20 20" aria-hidden="true" className="icon">
@@ -125,6 +125,7 @@ export default function HomePage() {
           <nav className={menuOpen ? "nav-links nav-open" : "nav-links"} aria-label="Main navigation">
             <a href="#how-it-works" onClick={closeMenu}>How it works</a>
             <a href="#features" onClick={closeMenu}>Features</a>
+            <a href="#plans" onClick={closeMenu}>Plans</a>
             <a href="#philosophy" onClick={closeMenu}>Our approach</a>
             <a href="#faq" onClick={closeMenu}>FAQ</a>
           </nav>
@@ -180,6 +181,18 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="pricing-section section-pad" id="plans">
+        <div className="container">
+          <div className="pricing-heading"><div className="section-kicker">ROOM TO GROW <span>— 04</span></div><h2>Start simple.<br /><em>Go deeper when ready.</em></h2><p>Choose the level of insight that fits your journey. These are proposed launch tiers, not active subscriptions.</p></div>
+          <div className="pricing-grid">
+            <article className="price-card"><span className="price-tag">THE STARTING POINT</span><h3>Free</h3><p className="price-desc">The essentials for building awareness.</p><div className="price-amount">₹0 <small>/ forever</small></div><ul><li>Daily nutrition tracking</li><li>Core food insights</li><li>Personal nutrition goals</li><li>Recent meal history</li></ul><a className="price-link" href="#waitlist">Join the launch list <Arrow /></a></article>
+            <article className="price-card price-featured"><span className="price-tag">FOR MORE CONTEXT</span><span className="price-planned">PROPOSED</span><h3>Plus</h3><p className="price-desc">More room to explore your nutrition.</p><div className="price-amount">₹599 <small>/ month · proposed</small></div><ul><li>Everything in Free</li><li>Expanded scan allowance</li><li>Detailed nutrition reports</li><li>Long-term trends and insights</li></ul><a className="price-link" href="#waitlist">Get launch updates <Arrow /></a></article>
+            <article className="price-card"><span className="price-tag">FOR THE DEEP DIVE</span><span className="price-planned">PROPOSED</span><h3>Pro</h3><p className="price-desc">A more complete nutrition workspace.</p><div className="price-amount">₹1,999 <small>/ month · proposed</small></div><ul><li>Everything in Plus</li><li>Advanced analytics and exports</li><li>Multiple profile support</li><li>Priority product support</li></ul><a className="price-link" href="#waitlist">Get launch updates <Arrow /></a></article>
+          </div>
+          <p className="pricing-note">Pricing and feature limits are indicative drafts only. No subscription is currently offered or charged through this website. Final inclusions and prices will be confirmed before release.</p>
+        </div>
+      </section>
+
       <section className="quote-section section-pad">
         <div className="container quote-inner"><span className="quote-mark">“</span><h2>Consistency gets easier when <em>clarity comes first.</em></h2><div className="quote-rule" /><p>Not another set of rules. A better way to understand your own choices.</p></div>
       </section>
@@ -207,7 +220,7 @@ export default function HomePage() {
       </section>
 
       <footer className="site-footer">
-        <div className="container"><div className="footer-main"><div><BrandMark /><p>See beyond the plate.<br />Understand the bigger picture.</p></div><div className="footer-links"><div><span>EXPLORE</span><a href="#how-it-works">How it works</a><a href="#features">Features</a><a href="#waitlist">Early access</a></div><div><span>INFORMATION</span><a href="/privacy">Privacy policy</a><a href="/terms">Terms of use</a><a href="mailto:hello@nutrilens.app">Contact</a></div></div></div><div className="footer-bottom"><span>© {new Date().getFullYear()} NutriLens. All rights reserved.</span><span>MADE FOR A MORE MINDFUL EVERYDAY.</span></div><p className="disclaimer">NutriLens provides general nutrition information and estimates for educational purposes only. It is not a medical device and does not provide medical advice, diagnosis or treatment. Food recognition and nutrition values may be inaccurate. Always verify product labels and consult a qualified professional for medical or dietary concerns.</p></div>
+        <div className="container"><div className="footer-main"><div><BrandMark /><p>See beyond the plate.<br />Understand the bigger picture.</p></div><div className="footer-links"><div><span>EXPLORE</span><a href="#how-it-works">How it works</a><a href="#features">Features</a><a href="#waitlist">Early access</a></div><div><span>INFORMATION</span><a href="/privacy">Privacy policy</a><a href="/terms">Terms of use</a><a href="#waitlist">Launch updates</a></div></div></div><div className="footer-bottom"><span>© {new Date().getFullYear()} NutriLens. All rights reserved.</span><span>MADE FOR A MORE MINDFUL EVERYDAY.</span></div><p className="disclaimer">NutriLens provides general nutrition information and estimates for educational purposes only. It is not a medical device and does not provide medical advice, diagnosis or treatment. Food recognition and nutrition values may be inaccurate. Always verify product labels and consult a qualified professional for medical or dietary concerns.</p></div>
       </footer>
     </main>
   );
